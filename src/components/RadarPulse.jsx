@@ -27,7 +27,7 @@ export default function RadarPulse() {
       {pulses.map((pulse) => (
         <div
           key={pulse.id}
-          className="absolute w-32 h-32 rounded-full border-2 border-cyan-400 animate-ping opacity-30 pointer-events-auto"
+          className="absolute w-32 h-32 rounded-full border-2 border-cyan-400 animate-ping opacity-30 pointer-events-none"
           style={{
             top: pulse.y - 64 + "px",
             left: pulse.x - 64 + "px",

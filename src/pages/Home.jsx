@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
 import CardContainerStack from "../components/Stack/CardContainerStack";
+import ProjectsSection from "../components/Proyects/ProjectsSection";
 
 export default function Home() {
   return (
@@ -77,13 +78,13 @@ export default function Home() {
           </div>
         </div>
         <div className="w-auto mt-100 px-30 ">
+          <ProjectsSection />
+        </div>
+
+        <div className="w-auto mt-100 px-30 ">
           <CardContainerStack />
         </div>
-        <span className="text-gray-400 text-3xl ">
-        &lt;/&gt;
-      </span>
       </section>
-      
     </>
   );
 }
