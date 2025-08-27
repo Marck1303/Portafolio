@@ -1,0 +1,46 @@
+[
+  {
+    "title": "Frontend",
+    "icon": "./FRONT/icons8-google-code.svg",
+    "technologies": [
+      { "name": "HTML", "logo": "/imagensobremi/HTML5.png" },
+      { "name": "Tailwind", "logo": "/imagensobremi/TAILWINDCSS.png" },
+      { "name": "CSS", "logo": "/imagensobremi/CSS3.png" },
+      { "name": "React", "logo": "/imagensobremi/REACTJS.png" },
+      { "name": "JavaScript", "logo": "/imagensobremi/JS.png" }
+    ]
+  },
+  {
+    "title": "Backend",
+    "icon": "./FRONT/front_logo.png",
+    "technologies": [
+      { "name": "Node.js", "logo": "/logos/nodejs.svg" },
+      { "name": "PHP", "logo": "/logos/php.svg" },
+      { "name": "Python", "logo": "/logos/python.svg" }
+    ]
+  },
+  {
+    "title": "Models",
+    "icon": "./FRONT/front_logo.png",
+    "technologies": [
+      { "name": "MySQL", "logo": "/logos/mysql.svg" },
+      { "name": "MongoDB", "logo": "/logos/mongodb.svg" }
+    ]
+  },
+  {
+    "title": "Testing",
+    "icon": "./FRONT/front_logo.png",
+    "technologies": [
+      { "name": "Jest", "logo": "/logos/jest.svg" },
+      { "name": "Cypress", "logo": "/logos/cypress.svg" }
+    ]
+  },
+  {
+    "title": "Tools",
+    "icon": "/icons/tools.svg",
+    "technologies": [
+      { "name": "Git", "logo": "/logos/git.svg" },
+      { "name": "VS Code", "logo": "/logos/vscode.svg" }
+    ]
+  }
+]
