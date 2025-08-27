@@ -73,7 +73,7 @@ export default function Home() {
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat
               iusto tenetur eum sint obcaecati, quia numquam quos aperiam.
               Repellendus minus odit blanditiis voluptatibus id fugiat
-              accusantium molestias quo fuga tempora.
+              accusantium molestias quo fuga temporaa.
             </p>
           </div>
         </div>
